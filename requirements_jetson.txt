@@ -1,0 +1,6 @@
+# Install torch separately from NVIDIA's Jetson wheel (see README_JETSON.md). Everything else:
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
